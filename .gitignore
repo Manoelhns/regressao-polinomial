@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Ferramentas do editor (extensão GitHub Copilot Modernize)
+.github/modernize/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
